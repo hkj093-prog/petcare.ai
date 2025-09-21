@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetHealth AI - 반려동물 질병 예측 플랫폼</title>
+    <meta
+      name="description"
+      content="AI 기반 반려동물 건강 예측 서비스. 혈통 데이터와 GPT 기술로 맞춤형 건강 리포트를 제공합니다."
+    />
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav-container">
+        <div class="logo">PetHealth AI</div>
+        <ul class="nav-menu">
+          <li><a href="#predict">질병 예측</a></li>
+          <li><a href="#info">정보센터</a></li>
+          <li><a href="#reviews">후기</a></li>
+          <li><a href="#contact">문의</a></li>
+          <li><div class="lang-selector">한/영</div></li>
+          <li><a href="#login" class="login-btn">로그인</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-container">
+        <h1>🐶 당신의 반려견, 얼마나 건강할까요?</h1>
+        <p>
+          AI 기반 혈통 분석과 수의사 전문 지식으로<br />맞춤형 건강 예측
+          리포트를 제공합니다
+        </p>
+        <button class="cta-button" onclick="startPrediction()">
+          예측 시작하기 ✨
+        </button>
+
+        <div class="hero-visual">
+          <div class="pet-card">
+            <span class="emoji">🐕‍🦺</span>
+            <h3>골든 리트리버</h3>
+          </div>
+          <div class="pet-card">
+            <span class="emoji">🐩</span>
+            <h3>푸들</h3>
+          </div>
+          <div class="pet-card">
+            <span class="emoji">🦮</span>
+            <h3>라브라도</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+      <div class="container">
+        <h2 class="section-title">우리의 핵심 서비스</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <span class="service-icon">🧬</span>
+            <h3>혈통 기반 데이터 분석</h3>
+            <p>
+              수백만 마리의 혈통 데이터를 분석하여 유전적 질병 위험도를 정확하게
+              예측합니다. 견종별 특성을 고려한 맞춤형 분석을 제공합니다.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <span class="service-icon">🤖</span>
+            <h3>GPT + 수의사 기반 예측</h3>
+            <p>
+              최신 AI 기술과 전문 수의사의 임상 경험을 결합하여 더욱 정확하고
+              신뢰할 수 있는 건강 예측을 제공합니다.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <span class="service-icon">📊</span>
+            <h3>맞춤형 건강 리포트</h3>
+            <p>
+              개별 반려동물의 특성에 맞춘 상세한 건강 리포트와 예방 관리
+              가이드를 PDF로 제공합니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+      <div class="container">
+        <h2 class="section-title">실제 사용자 후기</h2>
+        <div class="reviews-slider">
+          <div class="review-card">
+            <p class="review-text">
+              골든 리트리버 멍멍이의 건강 상태를 미리 알 수 있어서 정말 도움이
+              되었어요. 예측된 관절 질환에 대비해 미리 관리할 수 있었습니다.
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">김</div>
+              <div class="reviewer-info">
+                <h4>김지은님</h4>
+                <div class="pet-info">골든 리트리버, 3세</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <p class="review-text">
+              푸들의 특성을 정확히 분석해주셔서 놀랐습니다. 추천해주신 영양제와
+              관리법 덕분에 우리 쿠키가 더 건강해졌어요!
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">박</div>
+              <div class="reviewer-info">
+                <h4>박민수님</h4>
+                <div class="pet-info">토이푸들, 5세</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <p class="review-text">
+              상세한 리포트와 함께 근처 동물병원까지 추천해주셔서 정말
+              편리했습니다. 반려동물을 키우는 모든 분께 추천합니다.
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">이</div>
+              <div class="reviewer-info">
+                <h4>이서연님</h4>
+                <div class="pet-info">말티즈, 2세</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog">
+      <div class="container">
+        <h2 class="section-title">건강 정보 센터</h2>
+        <div class="blog-grid">
+          <div class="blog-card">
+            <div class="blog-image">🦴</div>
+            <div class="blog-content">
+              <h3>대형견 관절 건강 관리법</h3>
+              <p>
+                골든 리트리버, 라브라도 등 대형견에게 자주 발생하는 관절 질환의
+                예방과 관리 방법을 알아봅시다.
+              </p>
+              <div class="blog-meta">
+                <span>2024.03.15</span>
+                <a href="#" class="read-more">자세히 보기 →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-image">❤️</div>
+            <div class="blog-content">
+              <h3>소형견 심장 질환 조기 발견</h3>
+              <p>
+                푸들, 말티즈 등 소형견에게 흔한 심장 질환의 초기 증상과 관리
+                방법을 전문 수의사가 설명합니다.
+              </p>
+              <div class="blog-meta">
+                <span>2024.03.12</span>
+                <a href="#" class="read-more">자세히 보기 →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-image">🥗</div>
+            <div class="blog-content">
+              <h3>견종별 맞춤 영양 관리</h3>
+              <p>
+                견종과 연령별로 다른 영양 요구사항을 파악하고, 올바른 사료 선택
+                방법을 알아보세요.
+              </p>
+              <div class="blog-meta">
+                <span>2024.03.10</span>
+                <a href="#" class="read-more">자세히 보기 →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>PetHealth AI</h3>
+          <p>
+            AI 기반 반려동물 건강 예측 서비스로<br />더 건강한 반려 생활을
+            만들어갑니다.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link">📘</a>
+            <a href="#" class="social-link">📷</a>
+            <a href="#" class="social-link">🐦</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>서비스</h3>
+          <p><a href="#">질병 예측</a></p>
+          <p><a href="#">건강 리포트</a></p>
+          <p><a href="#">정보 센터</a></p>
+          <p><a href="#">전문가 상담</a></p>
+        </div>
+
+        <div class="footer-section">
+          <h3>회사 정보</h3>
+          <p><a href="#">회사 소개</a></p>
+          <p><a href="#">개인정보처리방침</a></p>
+          <p><a href="#">이용약관</a></p>
+          <p><a href="#">문의하기</a></p>
+        </div>
+
+        <div class="footer-section">
+          <h3>연락처</h3>
+          <p>📧 info@pethealth.ai</p>
+          <p>📞 1588-0000</p>
+          <p>🏢 서울시 강남구 테헤란로 123</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 PetHealth AI. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Popup Modal -->
+    <div class="popup-overlay" id="rewardPopup">
+      <div class="popup">
+        <h2>🎁 특별 혜택!</h2>
+        <p>
+          리포트 작성 후 피드백을 남겨주시면<br />스타벅스 기프티콘을 드립니다!
+        </p>
+        <div class="popup-buttons">
+          <button class="popup-btn primary" onclick="closePopup()">
+            참여하기
+          </button>
+          <button class="popup-btn secondary" onclick="closePopup()">
+            다음에
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
